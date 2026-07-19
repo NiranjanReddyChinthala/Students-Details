@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: white;
+}
+.id{
+    background-color: rgb(213, 214, 215);
+    width: 1200px;
+    height: auto;
+    margin-left: 1200px;
+    margin-top: 200px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 40px rgb(95, 54, 54);
+}
+h1{
+    text-align: center;
+    padding: 30px;
+    font-size: 80px;
+}
+input{
+    width: 800px;
+    height: 60px;
+    margin-left: 200px;
+    font-size: 30px;
+    padding: 10px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+h2{
+    font-size: 40px;
+    margin-top: 30px;
+    margin-left: 800px;
+    color: rgb(227, 15, 15);
+    cursor: pointer;
+}
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 70px;
+    margin: 50px 10px 40px 500px;
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    font-size: 40px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(74, 74, 231);
+}
+p{
+    text-align: center;
+}
+h3{
+    margin: 20px;
+    font-size: 80px;
+    color: rgb(131, 84, 84);
+}
+li{
+    font-size: 60px;
+    margin: 10px 10px 10px 70px;
+    color: rgb(86, 84, 84);
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 70px;
+    margin: 50px 10px 40px 800px;
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    font-size: 40px;
+    cursor: pointer;
+}
+.Allstudents{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 70px;
+    margin: 50px 10px 40px 700px;
+    background-color:rgb(3, 126, 3);
+    color: white;
+    border-radius: 20px;
+    font-size: 40px;
+    cursor: pointer;
+}
